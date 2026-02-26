@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0f0a1e;
+  --color-bg-card: #1a1040;
+  --color-bg-card-hover: #231456;
+  --color-accent: #f59e0b;
+  --color-accent-light: #fbbf24;
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+  --color-border: #2d2066;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+}
